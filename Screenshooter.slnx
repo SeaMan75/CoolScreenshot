@@ -1,7 +1,7 @@
 <Solution>
-  <Project Path="CoolScreenshot.Capture/CoolScreenshot.Capture.vbproj" />
-  <Project Path="CoolScreenshot.Core/CoolScreenshot.Core.vbproj" />
-  <Project Path="CoolScreenshot.Editor/CoolScreenshot.Editor.vbproj" />
-  <Project Path="CoolScreenshot.Rendering/CoolScreenshot.Rendering.vbproj" />
+  <Project Path="CoolScreenshot.Capture/CoolScreenshot.Capture.csproj" />
+  <Project Path="CoolScreenshot.Core/CoolScreenshot.Core.csproj" />
+  <Project Path="CoolScreenshot.Editor/CoolScreenshot.Editor.csproj" />
+  <Project Path="CoolScreenshot.Rendering/CoolScreenshot.Rendering.csproj" />
   <Project Path="Screenshooter/CoolScreenshot.App.csproj" />
 </Solution>

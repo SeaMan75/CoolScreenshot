@@ -1,0 +1,46 @@
+## Игнорируем файлы сборки и кэша Visual Studio
+
+# Результаты сборки
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Папка настроек и кэша Visual Studio (скрытая)
+.vs/
+
+# Пользовательские файлы Visual Studio
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# Результаты тестов
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+
+# NuGet пакеты (если вдруг используется старый packages.config)
+*.nupkg
+**/packages/*
+!**/packages/build/
+
+# Файлы ReSharper / Rider (если вдруг будешь использовать)
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# Файлы JetBrains Rider
+.idea/
+
+# Системные файлы
+Thumbs.db
+ehthumbs.db
+Desktop.ini
